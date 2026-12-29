@@ -1,0 +1,154 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(28,20,70,.65),rgba(55,35,110,.65)),
+        url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85')
+        center/cover fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 700px;
+}
+
+.form-card {
+    background: rgba(255,255,255,.95);
+    padding: 35px 45px;
+    border-radius: 23px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.25);
+    backdrop-filter: blur(15px);
+}
+
+.back-link {
+    color: #7152c6;
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-heading {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.heading-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.form-heading span {
+    color: #8c6ce0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.form-heading h1 {
+    color: #29204f;
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+.form-heading p {
+    color: #9991a8;
+    font-size: 12px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #392f5b;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #e4deef;
+    border-radius: 11px;
+    background: #faf9fd;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    transition: .3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #8a65df;
+    box-shadow: 0 0 0 3px rgba(138,101,223,.12);
+    background: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.publish-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(100deg,#7044d0,#a052df);
+    border: none;
+    color: white;
+    border-radius: 11px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.publish-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(112,68,208,.3);
+}
+
+.success,
+.error {
+    padding: 13px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    font-size: 12px;
+}
+
+.success {
+    color: #167347;
+    background: #e4f8ed;
+}
+
+.error {
+    color: #bd3535;
+    background: #fff0f0;
+}
+
+@media(max-width:550px) {
+    .form-card {
+        padding: 25px 20px;
+    }
+
+    .form-heading h1 {
+        font-size: 21px;
+    }
+}
